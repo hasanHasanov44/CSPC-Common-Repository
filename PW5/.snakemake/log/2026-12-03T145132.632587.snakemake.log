@@ -1,0 +1,3 @@
+NameError in file "/home/hasan/Test/CSPC/PW5/Snakefile", line 1:
+name 'cat' is not defined
+  File "/home/hasan/Test/CSPC/PW5/Snakefile", line 1, in <module>

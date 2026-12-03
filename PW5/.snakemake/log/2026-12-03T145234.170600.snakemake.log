@@ -1,0 +1,58 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-03 14:52:34
+  Workflow ID: a3e9f6f0-d718-475b-9107-2f5a1f8e642a
+  Platform: Linux-7.0.0-38-generic-x86_64-with-glibc2.43
+  Host: Hasan-HP-ProBook-4-G1i-16-inch-Notebook-AI-PC
+  User: hasan
+  Snakemake version: 9.27.0
+  Python version: 3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]
+  Command: /home/hasan/miniconda3/envs/cspc/bin/snakemake --cores 1
+  Snakefile: /home/hasan/Test/CSPC/PW5/Snakefile
+  Base directory: /home/hasan/Test/CSPC/PW5
+  Run directory: /home/hasan/Test/CSPC/PW5
+  Working directory: /home/hasan/Test/CSPC/PW5
+  Config file(s): []
+  Config MD5: 99914b932bd37a50b983c5e7c90ae93b
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job        count
+-------  -------
+analyse        1
+report         1
+all            1
+total          3
+
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 14:52:34 2026]
+localrule analyse:
+    input: data/seismogram_A.csv, data/seismogram_B.csv, analyse.py
+    output: results/events.csv
+    jobid: 2
+    reason: Missing output files: results/events.csv
+    resources: tmpdir=/tmp
+RuleException:
+CalledProcessError in file "/home/hasan/Test/CSPC/PW5/Snakefile", line 13:
+Command 'set -euo pipefail;  python analyse.py' returned non-zero exit status 1.
+[Thu Dec  3 14:52:34 2026]
+Error in rule analyse:
+    message: None
+    jobid: 2
+    input: data/seismogram_A.csv, data/seismogram_B.csv, analyse.py
+    output: results/events.csv
+    shell:
+        python analyse.py
+        (command exited with non-zero exit code)
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error messages
+Complete log(s): /home/hasan/Test/CSPC/PW5/.snakemake/log/2026-12-03T145234.170600.snakemake.log
+Elapsed time: 0:00:00.198610
+WorkflowError:
+At least one job did not complete successfully.

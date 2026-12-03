@@ -1,0 +1,19 @@
+=== EARTHQUAKE ANALISIS REPORT ===
+
+Record: seismogram_A.csv
+  P-wave arrival (tp): 108.42 s
+  S-wave arrival (ts): 144.08 s
+  Distance (R):        306.13 km
+  Peak Ground Vel:     1.5105 cm/s
+  Magnitude (M):       6.66
+
+Record: seismogram_B.csv
+  P-wave arrival (tp): 84.25 s
+  S-wave arrival (ts): 102.43 s
+  Distance (R):        156.07 km
+  Peak Ground Vel:     0.5711 cm/s
+  Magnitude (M):       5.36
+
+--- SUMMARY ---
+Closer earthquake:   seismogram_B.csv (156.07 km away)
+Stronger earthquake: seismogram_A.csv (Magnitude M = 6.66)
